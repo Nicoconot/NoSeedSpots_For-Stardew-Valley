@@ -19,7 +19,8 @@ Note: This mod has just been released, please consider checking under "Possible 
 
 ## FEATURES
  - Replaces generated seed spots with artifact spots in any map according to an user-defined spawn chance (default 0 for no seed spots ever).
-- Persistent data: Reloading a map will NOT reroll the existing seed spots. You can tweak the spawn chances throughout the day and between days, and only new spawns will be affected - If you've visited that map before, of course.
+- The host checks existing spots at day start, even on maps nobody has visited, and checks new spots reported by SMAPI during the day. Changing the chance affects only spots that haven't been processed yet.
+- Retained spots are marked on the object itself, so revisiting a map won't reroll them. When upgrading, matching spots from the old tracking list are marked automatically. The next normal save replaces the old list with these markers.
 
 
 ## KNOWN ISSUES
